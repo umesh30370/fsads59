@@ -1,0 +1,8 @@
+1	UI/UX Design & Visual Aesthetics
+2	Routing & Navigation
+3	Form Validation & Error Handling
+4	Authentication (Registration & Login)
+5	API Integration (Fetch / Axios)
+6	CRUD Operations
+7	Data Persistence (Local / Session Storage)
+8	Git Usage (Version Control)
